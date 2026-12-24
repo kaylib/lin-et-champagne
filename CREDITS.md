@@ -1,0 +1,35 @@
+# Credits und Quellen
+
+- **Q01 · Konzept und Name** — Nutzerentwurf „Linen et Champagne“ und Auswahl der Kombination aus Nordic Linen und Champagne & Graphite im Projektgespräch. Französische Fassung „Lin et Champagne“. Der private Dialog bleibt intern.
+- **KI-001 · Umsetzung** — OpenAI Codex unterstützte die Farbgestaltung, Programmierung, Farbstudie und Dokumentation. Der Entwurf wurde für dieses Projekt neu erstellt. Die genannten Stilrichtungen stammen aus dem Entwurfsgespräch.
+- **Q02 · Umsetzung und Farbwerte** — [Generator](build.py) und [Dateinachweise](nachweise/medien.yaml). Keine externen Theme-Pakete oder Schriftdateien eingebunden.
+
+## Technische Referenzen zur Nachprüfung
+
+Die folgenden Links führen zu den jeweiligen Projekten. Sie dienen als Prüfliste für die Anwendungstests. Ein Abgleich mit den aktuellen Fassungen steht aus.
+
+- KDE — [Farbschemata](https://develop.kde.org/docs/features/color-scheme/) und [Konsole](https://invent.kde.org/utilities/konsole)
+- fish — [Prompt](https://fishshell.com/docs/current/cmds/fish_prompt.html)
+- Mozilla — [Theme-Manifest](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/theme)
+- Microsoft — [VS Code Color Theme](https://code.visualstudio.com/api/extension-guides/color-theme)
+
+Die Produktnamen beschreiben die Zielanwendungen. Das Projekt ist unabhängig. Für die bereitgestellten Projektdateien gilt die [MIT-Lizenz](LICENSE). Rechte Dritter an Produktnamen bleiben unberührt.
+
+## Entwurf 0.2.0
+
+- KI-003 · OpenAI ImageGen, 25.12.2026. Lin.png ist eine synthetische Darstellung von Leinen. Ohne externe Bildvorlage erstellt.
+- KI-004 · OpenAI Codex. Eigene SVG-Pfade, Ordnersymbole, Aurorae-Rahmen und Installationsskript. Breeze dient als lokal installierter Ersatz für fehlende Symbole und wird nicht mitgeliefert.
+- Q03 · [KDE Aurorae](https://develop.kde.org/docs/plasma/aurorae/) für SVG-Struktur, Schaltflächen und Metadaten.
+- Q04 · [Mozilla](https://support.mozilla.org/en-US/kb/add-on-signing-in-firefox) zur Signaturpflicht. Beide Referenzen am 25.12.2026 geprüft. Die übrigen technischen Links oben bleiben Prüfvorschläge.
+- Q05 · [KDE Discuss zur Symbolsuche](https://discuss.kde.org/t/how-to-change-default-folder-icon-for-all-folders/1991) · 25.12.2026. inode-directory verwendet die eigene Salbei-Grafik von folder.svg.
+
+## 0.3.0
+
+- **KI-005** — OpenAI Codex unterstützte Entwurf und Programmierung von Zeigern, Plasma-Stil, Firefox-Erweiterung, Installationslogik, Tests und Dokumentation. SVGs und Cursor wurden lokal erzeugt.
+- **Q06** — [KDE Plasma-Stile](https://develop.kde.org/docs/plasma/theme/theme-details/) für Metadaten und Rückgriff auf Breeze.
+- **Q07** — [MDN Firefox-Themes](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/theme) für Farbrollen und Darstellung.
+- **Q08** — [Xcursor-Dateiformat](https://manpages.debian.org/bookworm/libxcursor-dev/XcursorFileLoad.3.en.html) für Zeigergrößen, Bilddaten und Klickpunkte.
+
+Die technischen Referenzen Q06 bis Q08 wurden am 25.12.2026 herangezogen.
+
+- **Q09** — [OpenAI Europe Terms of Use](https://openai.com/policies/eu-terms-of-use/), Abschnitt „Ownership of content“. KI-Anteile sind oben ausgewiesen.

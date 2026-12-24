@@ -1,0 +1,4 @@
+/intern/
+/dist/
+__pycache__/
+/screen-*.png

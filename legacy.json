@@ -1,0 +1,114 @@
+{
+  "Lin.png": [
+    "f349a6634100bf24f74cb26cded050c5d36de54a97cd5d52368514bc62ea9bf7"
+  ],
+  "aurorae/LinEtChampagne/LinEtChampagnerc": [
+    "99a22cd0efe17ad2206a166f4f37e13ed59da31eb36d36c88d271b4366d9806e"
+  ],
+  "aurorae/LinEtChampagne/alldesktops.svg": [
+    "6986dd35a3714d3537fec5a5f3895381444d62d47d0c1cde37fc4a61c34e2589",
+    "f0511e2d771c154186e0ae430a012f673f9475543d02ffec44baf23724ee0f56"
+  ],
+  "aurorae/LinEtChampagne/close.svg": [
+    "af7ee3b12a8cb5650464965ecb20bf9f5d7ba8c728c98e1704db80af159ac199",
+    "0c63e8a1dd2b5d8d6feef1f82a44fd692882b2029768b4fc49f5a27cabcefab3"
+  ],
+  "aurorae/LinEtChampagne/decoration.svg": [
+    "74cadc10964f124aeb5b6f981d6e6921d4d61b429155ebb8084f47202483ca77"
+  ],
+  "aurorae/LinEtChampagne/help.svg": [
+    "ec4a48c35d11cec6cad9906c5a004b87dfea083a5af5f8ee72e3175a5958d226",
+    "5b86fc238830318a659da5ebd4b71dd32780642e69978dca9d3e4feec7387441"
+  ],
+  "aurorae/LinEtChampagne/keepabove.svg": [
+    "9e95049691c0e7dada32d09b8f9ff64151fe6d70e3072470b398fe42d64dc862",
+    "29aec1f79b50f1adf30ebbe5c2a8fad7917bdd628a34693544be8cac80584bd1"
+  ],
+  "aurorae/LinEtChampagne/keepbelow.svg": [
+    "3b4ef0d43ba9954e69ebf46284a624ca35c70e927e62b18613a2f8fd3518b5f3",
+    "f2cdbbff523053b0402f4b73e902624e41523ecc1cda2e3d5189bf337aca2ab9"
+  ],
+  "aurorae/LinEtChampagne/maximize.svg": [
+    "290e16ec600b363ac60b0cd7aab263b7c5a866176caa06e5735f9d913d0d3632",
+    "846b7acea44c4c7b846e4fc8db9b73261ff56ed245aa78003c2584e3cb4d7f93"
+  ],
+  "aurorae/LinEtChampagne/metadata.desktop": [
+    "83c3ba88475df853a91eeea8d9cec74b9e41652c1e7dfc07305e105c8c145c3c"
+  ],
+  "aurorae/LinEtChampagne/minimize.svg": [
+    "353ed90df6d3ec0ab3fa798a6ef434679ab3de0b49c8d1b2ce41cca49b02ceac",
+    "358e6da321d8d8f4f53d8acdb05c84401ad4022c4d5699ae4a0104be4e6c26a0"
+  ],
+  "aurorae/LinEtChampagne/restore.svg": [
+    "ed066be647c7325582df95a0a129af3bde2900fddce97213b5969d978dcc9ef2",
+    "59fa201f20173b461f2ce5a06d1611c2315e765155dfc85e74956664fe52d788"
+  ],
+  "aurorae/LinEtChampagne/shade.svg": [
+    "64fe0e0a645624c2a7bac36c51334a94dd0a9e7602d9ee0329db7e9fb3fe6250",
+    "2052fe9fbc524b0bc0e10cd5c737e6042a50bd2c6cecfa3699083e356f66b816"
+  ],
+  "firefox/manifest.json": [
+    "b5bcb6f4687c106c640c7f8b2cd9ad9f37c2c669ad2150e1039d247a126e4d7a"
+  ],
+  "fish/lin.fish": [
+    "fa5fb7f078594da5c32b384e3a2c2d6a26416a17ae7536f191fa45e287415c77"
+  ],
+  "icons/index.theme": [
+    "e38bf5ea34ed93b26109d4d5d07fa61b4f48699c537e34b04b424468a19806c3",
+    "50d9c224783d572682247924f484fb0fbb4f2266d3978ce07e648510e0041a58"
+  ],
+  "icons/mimetypes/inode-directory.svg": [
+    "43f4077c206102afbe7ea43eed85d3664c74704501e1045193781794bd3ab746"
+  ],
+  "icons/places/folder-desktop.svg": [
+    "e8dee50f19f31d72216615a61e6071083eaf92ac9ed911681b473c840ddbd99f"
+  ],
+  "icons/places/folder-development.svg": [
+    "9177884772b768ac9b4f92c4c30d0bbff911898859c9b34c8855b82d1f1e12e3"
+  ],
+  "icons/places/folder-documents.svg": [
+    "550dd9954b45870ddc46e694abf75b5af3c083f6fb893025ccc01f844b85d941"
+  ],
+  "icons/places/folder-download.svg": [
+    "c2b1755b2a25123bf20c5fc621701d7d7700f51263516d7cd023a79ed5f55668"
+  ],
+  "icons/places/folder-music.svg": [
+    "778b66aaee8775757bf8a69f14a048f2034f36187f24f2baec551f5d8d562d4f"
+  ],
+  "icons/places/folder-open.svg": [
+    "43f4077c206102afbe7ea43eed85d3664c74704501e1045193781794bd3ab746"
+  ],
+  "icons/places/folder-pictures.svg": [
+    "cfb1d4eca1f095fb12397bd1b5dd416682fb956d2806ff0c651c8da7bf740d19"
+  ],
+  "icons/places/folder-publicshare.svg": [
+    "ef3e51810e9e68c483760ed79f2b55a9b2ad9de6e9b8f88cbd79c01e413bb5d7"
+  ],
+  "icons/places/folder-templates.svg": [
+    "06f2b6ccc473ac149742ad0633a2b2cf8f47192cf7b65fba14c983b200f66165"
+  ],
+  "icons/places/folder-videos.svg": [
+    "6c87428bfb840900cc0d2a08acbe0963c78e290c91ac0de5b759e3620bd220a2"
+  ],
+  "icons/places/folder.svg": [
+    "43f4077c206102afbe7ea43eed85d3664c74704501e1045193781794bd3ab746"
+  ],
+  "icons/places/user-home.svg": [
+    "cfc230fe3e61f88eb3df760d57e6c2991397833f4359249d285ca4cc21952dd4"
+  ],
+  "konsole/LinEtChampagne.colorscheme": [
+    "fbffd4a351f6dcb0ea285775f4c05c15477ebc87e6b8f007f522c5b2e01aa3a1"
+  ],
+  "konsole/LinEtChampagne.profile": [
+    "bb2f0633bd2096cc8b2c3709d42d9f246a39a8d7032c9d656aa212628522b25d"
+  ],
+  "plasma/LinEtChampagne.colors": [
+    "efd66248bd62d9ffd3ea06d852108308c863071343ab8abe27df9ec084c300f8"
+  ],
+  "vscode/package.json": [
+    "177ef465f22ef7e0d40d362a06f21eba0f1be21789393f304c78c91cb2284fa5"
+  ],
+  "vscode/themes/lin.json": [
+    "d2b01718a9f3144f17e10ac4252c241d33c35aa96d9b2e7e3eddd4b0515608a4"
+  ]
+}

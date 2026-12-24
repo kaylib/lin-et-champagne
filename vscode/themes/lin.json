@@ -1,0 +1,107 @@
+{
+  "name": "Lin et Champagne",
+  "type": "light",
+  "colors": {
+    "editor.background": "#F7F5F0",
+    "terminal.background": "#F7F5F0",
+    "tab.activeBackground": "#F7F5F0",
+    "input.background": "#F7F5F0",
+    "button.foreground": "#F7F5F0",
+    "statusBar.foreground": "#F7F5F0",
+    "sideBar.background": "#F5F3EE",
+    "titleBar.activeBackground": "#F5F3EE",
+    "editor.lineHighlightBackground": "#F5F3EE",
+    "activityBar.background": "#EBE8E1",
+    "editorGroupHeader.tabsBackground": "#EBE8E1",
+    "tab.inactiveBackground": "#EBE8E1",
+    "panel.background": "#EBE8E1",
+    "foreground": "#343B39",
+    "editor.foreground": "#343B39",
+    "terminal.foreground": "#343B39",
+    "sideBar.foreground": "#343B39",
+    "titleBar.activeForeground": "#343B39",
+    "list.activeSelectionForeground": "#343B39",
+    "activityBar.foreground": "#386358",
+    "statusBar.background": "#386358",
+    "button.background": "#386358",
+    "editorCursor.foreground": "#386358",
+    "focusBorder": "#805D34",
+    "tab.activeBorderTop": "#805D34",
+    "activityBar.activeBorder": "#805D34",
+    "editor.selectionBackground": "#D5E3DB",
+    "list.activeSelectionBackground": "#D5E3DB",
+    "terminal.selectionBackground": "#D5E3DB",
+    "editorLineNumber.foreground": "#636760",
+    "descriptionForeground": "#636760",
+    "sideBar.border": "#D2CCC0",
+    "panel.border": "#D2CCC0",
+    "terminal.ansiBlack": "#343B39",
+    "terminal.ansiBrightBlack": "#505653",
+    "terminal.ansiRed": "#993E36",
+    "terminal.ansiBrightRed": "#A04437",
+    "terminal.ansiGreen": "#386358",
+    "terminal.ansiBrightGreen": "#406C48",
+    "terminal.ansiYellow": "#805D34",
+    "terminal.ansiBrightYellow": "#88582A",
+    "terminal.ansiBlue": "#336482",
+    "terminal.ansiBrightBlue": "#346787",
+    "terminal.ansiMagenta": "#805477",
+    "terminal.ansiBrightMagenta": "#875678",
+    "terminal.ansiCyan": "#236663",
+    "terminal.ansiBrightCyan": "#246561",
+    "terminal.ansiWhite": "#DDD9D0",
+    "terminal.ansiBrightWhite": "#F7F5F0"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment"
+      ],
+      "settings": {
+        "foreground": "#636760"
+      }
+    },
+    {
+      "scope": [
+        "string"
+      ],
+      "settings": {
+        "foreground": "#386358"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#805477"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric"
+      ],
+      "settings": {
+        "foreground": "#805D34"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#336482"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type"
+      ],
+      "settings": {
+        "foreground": "#236663"
+      }
+    }
+  ]
+}

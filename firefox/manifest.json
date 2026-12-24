@@ -1,0 +1,48 @@
+{
+  "manifest_version": 2,
+  "name": "Lin et Champagne",
+  "version": "0.3.0",
+  "description": "Leinen, Salbei und Bronze f\u00fcr Firefox.",
+  "theme": {
+    "colors": {
+      "frame": "#EBE8E1",
+      "tab_background_text": "#343B39",
+      "tab_selected": "#F5F3EE",
+      "tab_text": "#343B39",
+      "tab_line": "#805D34",
+      "toolbar": "#F5F3EE",
+      "toolbar_text": "#343B39",
+      "toolbar_field": "#F7F5F0",
+      "toolbar_field_text": "#343B39",
+      "toolbar_field_border": "#D2CCC0",
+      "toolbar_field_focus": "#F7F5F0",
+      "toolbar_field_text_focus": "#343B39",
+      "icons": "#386358",
+      "popup": "#F7F5F0",
+      "popup_text": "#343B39",
+      "sidebar": "#F5F3EE",
+      "sidebar_text": "#343B39",
+      "sidebar_highlight": "#D5E3DB",
+      "sidebar_highlight_text": "#343B39",
+      "ntp_background": "#F7F5F0",
+      "ntp_text": "#343B39",
+      "button_background_hover": "#D5E3DB",
+      "frame_inactive": "#EBE8E1",
+      "icons_attention": "#805D34",
+      "toolbar_field_border_focus": "#386358",
+      "toolbar_field_highlight": "#386358",
+      "toolbar_field_highlight_text": "#F7F5F0",
+      "popup_border": "#D2CCC0",
+      "popup_highlight": "#D5E3DB",
+      "popup_highlight_text": "#343B39",
+      "sidebar_border": "#D2CCC0",
+      "button_background_active": "#C4D8CF",
+      "tab_loading": "#386358",
+      "toolbar_bottom_separator": "#D2CCC0",
+      "toolbar_top_separator": "#D2CCC0"
+    },
+    "properties": {
+      "color_scheme": "light"
+    }
+  }
+}

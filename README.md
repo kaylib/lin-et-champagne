@@ -1,2 +1,69 @@
-# lin-et-champagne
-An elegant warm light theme for KDE Plasma, Konsole, fish, Firefox and VS Code.
+# Lin et Champagne
+
+**denkakt.design · Plasma 6 · 0.3.0 · Testfassung**
+
+Warme Papierflächen, Ordner in Salbeigrün und dunkle Bronzeakzente. Das Theme verbindet KDE Plasma, Dolphin, Konsole, fish, Firefox und VS Code. Jedes Element lässt sich einzeln auswählen.
+
+[Theme herunterladen](https://github.com/kaylib/lin-et-champagne/archive/refs/heads/main.zip) · [MIT-Lizenz](LICENSE) · [Credits](CREDITS.md)
+
+![Helles Leinen im Morgenlicht, KI-generiertes Hintergrundbild](Lin.png)
+
+![Dokumente](icons/places/folder-documents.svg) ![Downloads](icons/places/folder-download.svg) ![Bilder](icons/places/folder-pictures.svg) ![Musik](icons/places/folder-music.svg) ![Videos](icons/places/folder-videos.svg)
+
+## Neu in 0.3.0
+
+| Komponente | Gestaltung |
+| --- | --- |
+| Plasma-Stil | Helle, leicht durchscheinende Kontrollleiste. Die Anordnung der Widgets bleibt erhalten. |
+| Mauszeiger | Dunkles Salbei mit heller Kontur und champagnerfarbener Spitze. Acht Formen von 24 bis 64 px. |
+| Firefox | Helle Adressleiste, bronze markierte Tabs und kontrastierende Auswahlfarben. |
+| Installation | Automatische Erkennung früherer Pakete, lokale Sicherung und Deinstallation. |
+
+![Pfeil](art/left_ptr.svg) ![Link](art/pointer.svg) ![Text](art/text.svg) ![Ziel](art/crosshair.svg) ![Bewegen](art/move.svg) ![Horizontal](art/ew-resize.svg) ![Vertikal](art/ns-resize.svg) ![Gesperrt](art/not-allowed.svg)
+
+## Von 0.2.x aktualisieren
+
+Entpacke die neue Version in einen eigenen Ordner. Öffne dort ein Terminal. Verwende kein sudo.
+
+```bash
+python3 install.py --update --dry-run
+python3 install.py --update --extras
+```
+
+Der zweite Befehl aktualisiert die Dateien und wählt den Plasma-Stil sowie das Zeigerdesign aus. Melde dich anschließend ab und wieder an. Die bisherige Auswahl für Fenster, Farben, Hintergrund und Konsole bleibt bestehen. Für eine schwebende Leiste wähle im Bearbeitungsmodus der Kontrollleiste die schwebende Darstellung und etwa 46 px Höhe.
+
+Ohne --extras werden nur Dateien installiert. Der Abgleich erfolgt beim Aufruf aus einem neuen lokalen Paket. Es gibt keinen Netzwerkabruf oder Hintergrunddienst. Bekannte Originale aus 0.2.0 bis 0.2.2 werden automatisch ersetzt. Bei unbekannten Änderungen bricht die Vorprüfung ab. Sichere eigene Anpassungen separat.
+
+## Erstinstallation
+
+Vorausgesetzt werden Python 3.10 oder neuer, Plasma 6 mit Aurorae und Breeze, Konsole und fish. Die Pfade für VS Code beziehen sich auf die klassische Linux-Installation.
+
+```bash
+python3 install.py --dry-run
+python3 install.py --apply
+```
+
+Der zweite Befehl aktiviert zusätzlich Farbschema, Ordnersymbole, Fensterdekoration mit 4 px Ecken, Leinenbild und Konsole-Profil. Der fish-Prompt wird über conf.d auch bei reiner Dateiinstallation geladen. Fenster mit eigener Titelleiste können anders aussehen. Nach dem Wechsel neu anmelden.
+
+- **VS Code** neu starten und das Farbdesign „Lin et Champagne“ auswählen.
+- **Firefox** über `about:debugging#/runtime/this-firefox` öffnen und das temporäre Add-on aus `firefox/manifest.json` laden. Nach einem Neustart erneut laden. Der Neubau erzeugt das unsignierte Paket unter `dist/lin-firefox.zip`. [Mozilla zur Signaturpflicht](https://support.mozilla.org/en-US/kb/add-on-signing-in-firefox).
+- **Plasma** bietet den Stil und die Mauszeiger in den Systemeinstellungen jeweils unter „Lin et Champagne“ an. Für weitere Zeigerformen dient Breeze als Ersatz.
+
+## Entfernen
+
+Wähle zuerst andere Farben, Symbole, Fensterdekoration, Plasma-Stil, Mauszeiger und Hintergrund sowie ein anderes Konsole-Profil und VS-Code-Farbdesign. Beende die temporäre Firefox-Erweiterung. Prüfe anschließend die Dateiliste.
+
+```bash
+python3 install.py --uninstall --dry-run
+python3 install.py --uninstall
+```
+
+Der Installer sichert unveränderte erkannte Dateien vor dem Entfernen. Veränderte Dateien, Sicherungen und deren Verzeichnisse bleiben erhalten. Die Konfigurationsauswahl wird nicht zurückgesetzt. Sicherungen liegen normalerweise unter `~/.local/share/LinEtChampagne/backup/`. Sie können private Einstellungen enthalten und gehören nicht in Git.
+
+## Entwicklung und Freigabe
+
+Für den Neubau werden zusätzlich Pillow und rsvg-convert benötigt. `python3 build.py` generiert die Komponenten neu. `python3 pruefen.py` prüft eine isolierte Installation und vorhandene ältere ZIPs unter dist/. Mit `sha256sum -c nachweise/SHA256SUMS` lässt sich der Paketstand vergleichen.
+
+[Credits und Quellen](CREDITS.md) · [Mediennachweise](nachweise/medien.yaml) · [Farbstudie](vorschau.html)
+
+Die neuen Komponenten sind noch nicht im laufenden Plasma-Desktop bestätigt. Firefox benötigt für die dauerhafte Installation eine Mozilla-Signatur.

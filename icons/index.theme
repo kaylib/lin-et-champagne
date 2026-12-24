@@ -1,0 +1,19 @@
+[Icon Theme]
+Name=Lin et Champagne
+Comment=Salbei
+Inherits=breeze,hicolor
+Directories=places,mimetypes
+
+[mimetypes]
+Size=48
+Type=Scalable
+MinSize=16
+MaxSize=512
+Context=MimeTypes
+
+[places]
+Size=48
+Type=Scalable
+MinSize=16
+MaxSize=512
+Context=Places
