@@ -39,7 +39,7 @@
   titel: Lin et Champagne · README.md
   typ: md
   datei: README.md
-  sha256: 9d553416c5055711b27f1425c8d6367bc2ba2248453a4c0e11ce5ae58bf96ca5
+  sha256: 741ab424b39491a0af5224a2797ed641fda7aadab184ac0c6a497035e32cc0e9
   herkunft:
     art: ki
     urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
@@ -76,7 +76,7 @@
   titel: Lin et Champagne · CREDITS.md
   typ: md
   datei: CREDITS.md
-  sha256: 7a38d607ab7a039c005b0ea64e926df797aa679ff3ee959715f8a4e6d4f25ae0
+  sha256: 2fb584b90d55b5f9399b0cae600980b527bf561cc66cc1b32075ea1fc4a54bb3
   herkunft:
     art: ki
     urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
@@ -3606,6 +3606,76 @@
     begruendung_fremdeinsatz: ''
     urheberangabe: CREDITS.md
     platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-ATELIER-002-GRAFIK-MINT
+  version: v002
+  titel: Mint-Salbei-v002.zip
+  typ: Archiv
+  datei: downloads/Mint-Salbei-v002.zip
+  sha256: 2584323b8f6b7aef41588943a4b0dadbad46f31c5772c10ff4cc9437e5f127a8
+  herkunft:
+    art: Remix
+    urheber: Clement Lefebvre / Lin et Champagne
+    plattform: OpenAI Codex
+    original_url: https://github.com/linuxmint/mint-x-icons/blob/c37445a7b79fb818d2c1dfa2e24baac6a472c039/debian/copyright
+    abgerufen_am: '2026-12-25'
+    bestandteile_ids: []
+    ki_protokoll_id: KI-007
+  lizenz:
+    bezeichnung_und_version: GPL-3.0-or-later
+    lizenz_url: https://github.com/linuxmint/mint-x-icons/blob/c37445a7b79fb818d2c1dfa2e24baac6a472c039/debian/copyright
+    beleg_ids:
+    - Q10
+    einschraenkungen: Lizenztexte und Quellen mitliefern. Einzelhinweise im Archiv
+      beachten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-ATELIER-002
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: Remix der genannten Originalgrafiken
+    urheberangabe: CREDITS.md
+    platzierung: downloads/
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-ATELIER-002-GRAFIK-LINOXYIVOIRE
+  version: v003
+  titel: LinOxyIvoire-v003.tar.gz
+  typ: Archiv
+  datei: downloads/LinOxyIvoire-v003.tar.gz
+  sha256: 2593a47263b3a49e3f8a3a1080fedcad273b44b21d59cc98628f31b3e3bb9dc9
+  herkunft:
+    art: Remix
+    urheber: KDE Oxygen / Lin et Champagne
+    plattform: OpenAI Codex
+    original_url: https://github.com/KDE/oxygen/blob/2a9a8989be69309773d382990402ebab563038fe/cursors/LICENSE
+    abgerufen_am: '2026-12-25'
+    bestandteile_ids: []
+    ki_protokoll_id: KI-007
+  lizenz:
+    bezeichnung_und_version: LGPL-3.0-only
+    lizenz_url: https://github.com/KDE/oxygen/blob/2a9a8989be69309773d382990402ebab563038fe/cursors/LICENSE
+    beleg_ids:
+    - Q12
+    einschraenkungen: Lizenztexte und Quellen mitliefern. Einzelhinweise im Archiv
+      beachten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-ATELIER-002
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: Remix der genannten Originalgrafiken
+    urheberangabe: CREDITS.md
+    platzierung: downloads/
     status: Testfassung
     geprueft_am: ''
     geprueft_von: ''

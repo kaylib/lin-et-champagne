@@ -4,7 +4,18 @@
 
 Warme Papierflächen, Ordner in Salbeigrün und dunkle Bronzeakzente. Das Theme verbindet KDE Plasma, Dolphin, Konsole, fish, Firefox und VS Code. Jedes Element lässt sich einzeln auswählen.
 
-[Theme herunterladen](https://github.com/kaylib/lin-et-champagne/archive/refs/heads/main.zip) · [MIT-Lizenz](LICENSE) · [Credits](CREDITS.md)
+[Theme herunterladen](https://github.com/kaylib/lin-et-champagne/archive/refs/heads/main.zip) · [MIT für das Haupttheme](LICENSE) · [Credits](CREDITS.md)
+
+## Optionale Erweiterungen
+
+Die beiden eigenständigen Pakete enthalten ihre Quellgrafiken, Generatoren und Lizenzhinweise. Die Installation des Hauptthemes aktiviert sie nicht automatisch.
+
+| Download | Installation unter Plasma 6 | Herkunft und Lizenz |
+| --- | --- | --- |
+| [Mint Salbei II · ZIP](https://github.com/kaylib/lin-et-champagne/raw/refs/heads/main/downloads/Mint-Salbei-v002.zip) | Entpacken, nur `Mint-Salbei/LinMintAtelier` nach `~/.local/share/icons/` kopieren. Unter **Symbole** auswählen. | [Linux Mint · Mint-X](https://github.com/linuxmint/mint-x-icons) · GPL-3.0-or-later |
+| [Oxygen Ivoire · TAR.GZ](https://github.com/kaylib/lin-et-champagne/raw/refs/heads/main/downloads/LinOxyIvoire-v003.tar.gz) | Unter **Mauszeiger** aus Datei installieren oder den entpackten Ordner `LinOxyIvoire` nach `~/.icons/` kopieren. | [KDE · Oxygen](https://github.com/KDE/oxygen/tree/2a9a8989be69309773d382990402ebab563038fe/cursors) · LGPL-3.0 |
+
+Vorhandene Ordner nicht überschreiben. Starte die Systemeinstellungen nach dem Kopieren neu. Zur Rückkehr das vorherige Symbol- oder Zeigerthema auswählen. Die Erweiterungen werden separat verwaltet und bei der Deinstallation des Hauptthemes nicht entfernt.
 
 ## Fokus · Neu in 0.3.1
 

@@ -13,7 +13,7 @@ Die folgenden Links führen zu den jeweiligen Projekten. Sie dienen als Prüflis
 - Mozilla — [Theme-Manifest](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/theme)
 - Microsoft — [VS Code Color Theme](https://code.visualstudio.com/api/extension-guides/color-theme)
 
-Die Produktnamen beschreiben die Zielanwendungen. Das Projekt ist unabhängig. Für die bereitgestellten Projektdateien gilt die [MIT-Lizenz](LICENSE). Rechte Dritter an Produktnamen bleiben unberührt.
+Die Produktnamen beschreiben die Zielanwendungen. Das Projekt ist unabhängig. Für das Haupttheme ohne die separat lizenzierten Erweiterungen gilt die [MIT-Lizenz](LICENSE). Rechte Dritter an Produktnamen bleiben unberührt.
 
 ## Entwurf 0.2.0
 
@@ -37,3 +37,9 @@ Die technischen Referenzen Q06 bis Q08 wurden am 25.12.2026 herangezogen.
 ## 0.3.1 · Fokus
 
 KI-008 · Variante der eigenen Aurorae-Dekoration, mit OpenAI Codex erstellt. Q03 ist die technische Referenz. Fokus.png zeigt eine gerenderte Vergleichsansicht. Das separate Archiv enthält die gleichen Dateien wie [die Variante im Projekt](aurorae/LinEtChampagneFokus/). MIT.
+
+## Erweiterungen · eigene Lizenzbedingungen
+
+- **Q10 · Mint Salbei II** — [Mint-X](https://github.com/linuxmint/mint-x-icons/tree/c37445a7b79fb818d2c1dfa2e24baac6a472c039/usr/share/icons/Mint-X/places/48), Copyright 2010–2014 Clement Lefebvre. [GPL-3.0-or-later](https://github.com/linuxmint/mint-x-icons/blob/c37445a7b79fb818d2c1dfa2e24baac6a472c039/debian/copyright). Ordner und Papierkörbe umgefärbt und eigene Zeichen ergänzt. Die MIT-Quellzeichen bleiben mit ihrem Hinweis im ZIP enthalten.
+- **Q12 · Oxygen Ivoire** — [KDE Oxygen](https://github.com/KDE/oxygen/tree/2a9a8989be69309773d382990402ebab563038fe/cursors/src), Grafikkontakt laut README Riccardo Iaconelli. [GNU LGPL Version 3](https://github.com/KDE/oxygen/blob/2a9a8989be69309773d382990402ebab563038fe/cursors/LICENSE). 13 Zeigerformen, neue Palette, Größen und Aliasse. Für den Neubau im entpackten Ordner python3 generate.py ausführen. Die erzeugten Zeiger liegen im Unterordner LinOxyIvoire/cursors.
+- **KI-006 und KI-007** — Unabhängige Bearbeitungen vom 25.12.2026 mit OpenAI Codex. Jede Erweiterung wird mit Originalen, Bearbeitungsquellen und Lizenztexten als separates Archiv angeboten. Die Lizenz des Hauptthemes gilt nicht pauschal für diese Archive.
