@@ -33,3 +33,7 @@ Die Produktnamen beschreiben die Zielanwendungen. Das Projekt ist unabhängig. F
 Die technischen Referenzen Q06 bis Q08 wurden am 25.12.2026 herangezogen.
 
 - **Q09** — [OpenAI Europe Terms of Use](https://openai.com/policies/eu-terms-of-use/), Abschnitt „Ownership of content“. KI-Anteile sind oben ausgewiesen.
+
+## 0.3.1 · Fokus
+
+KI-008 · Variante der eigenen Aurorae-Dekoration, mit OpenAI Codex erstellt. Q03 ist die technische Referenz. Fokus.png zeigt eine gerenderte Vergleichsansicht. Das separate Archiv enthält die gleichen Dateien wie [die Variante im Projekt](aurorae/LinEtChampagneFokus/). MIT.

@@ -1,10 +1,24 @@
 # Lin et Champagne
 
-**denkakt.design · Plasma 6 · 0.3.0 · Testfassung**
+**denkakt.design · Plasma 6 · 0.3.1 · Testfassung**
 
 Warme Papierflächen, Ordner in Salbeigrün und dunkle Bronzeakzente. Das Theme verbindet KDE Plasma, Dolphin, Konsole, fish, Firefox und VS Code. Jedes Element lässt sich einzeln auswählen.
 
 [Theme herunterladen](https://github.com/kaylib/lin-et-champagne/archive/refs/heads/main.zip) · [MIT-Lizenz](LICENSE) · [Credits](CREDITS.md)
+
+## Fokus · Neu in 0.3.1
+
+Die aktive Titelleiste trägt einen dunkleren Champagnerton (`#D6CCBA`). Inaktive Fenster behalten den hellen Leinenton (`#EBE8E1`). Die bisherige Fensterdekoration bleibt auswählbar.
+
+![Gerenderter Vergleich der aktiven und inaktiven Titelleiste](Fokus.png)
+
+[ Nur die Fensterdekoration herunterladen ](https://github.com/kaylib/lin-et-champagne/raw/refs/heads/main/downloads/LinEtChampagneFokus.tar.gz)
+
+Entpacke den Ordner `LinEtChampagneFokus` aus dem Archiv nach `~/.local/share/aurorae/themes/`. Wenn du bereits die Vorschau installiert hast, kannst du sie weiterverwenden. Bei einer kompletten Installation oder Aktualisierung legt das Skript die Variante automatisch mit ab.
+
+Wähle anschließend in **Systemeinstellungen → Fensterdekoration** den Eintrag **Lin et Champagne – Fokus**. Der Schalter `--apply` aktiviert weiterhin die ursprüngliche Dekoration. Anwendungen mit eigener Titelleiste können abweichen.
+
+## Hintergrundbild
 
 ![Helles Leinen im Morgenlicht, KI-generiertes Hintergrundbild](Lin.png)
 
@@ -21,7 +35,7 @@ Warme Papierflächen, Ordner in Salbeigrün und dunkle Bronzeakzente. Das Theme 
 
 ![Pfeil](art/left_ptr.svg) ![Link](art/pointer.svg) ![Text](art/text.svg) ![Ziel](art/crosshair.svg) ![Bewegen](art/move.svg) ![Horizontal](art/ew-resize.svg) ![Vertikal](art/ns-resize.svg) ![Gesperrt](art/not-allowed.svg)
 
-## Von 0.2.x aktualisieren
+## Von 0.2.x oder 0.3.0 aktualisieren
 
 Entpacke die neue Version in einen eigenen Ordner. Öffne dort ein Terminal. Verwende kein sudo.
 

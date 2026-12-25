@@ -35,11 +35,11 @@
     geprueft_am: ''
     geprueft_von: ''
 - id: LIN-THEME-001-TEXT-README-MD
-  version: 0.3.0
+  version: 0.3.1
   titel: Lin et Champagne · README.md
   typ: md
   datei: README.md
-  sha256: 3cca474edd1135eab703a05bbc18901bf0531507d44ae6cb9bebd34e5133f745
+  sha256: 9d553416c5055711b27f1425c8d6367bc2ba2248453a4c0e11ce5ae58bf96ca5
   herkunft:
     art: ki
     urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
@@ -72,11 +72,11 @@
     geprueft_am: ''
     geprueft_von: ''
 - id: LIN-THEME-001-TEXT-CREDITS-MD
-  version: 0.3.0
+  version: 0.3.1
   titel: Lin et Champagne · CREDITS.md
   typ: md
   datei: CREDITS.md
-  sha256: 2da39c2bfeb5674ee2834d366570facd340de5908a82794d61b0ff507a70f355
+  sha256: 7a38d607ab7a039c005b0ea64e926df797aa679ff3ee959715f8a4e6d4f25ae0
   herkunft:
     art: ki
     urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
@@ -3023,6 +3023,582 @@
   verwendungen:
   - format: Software
     produktion: LIN-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-TEXT-LINETCHAMPAGNEFOKUS-TAR-GZ
+  version: 0.3.1
+  titel: Fokus · LinEtChampagneFokus.tar.gz
+  typ: gz
+  datei: downloads/LinEtChampagneFokus.tar.gz
+  sha256: 6f96d9f5a493dcb467ccaf63304cf4729b187dccc1f6856eaa212ce9e87266e5
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-FOKUS-PNG
+  version: 0.3.1
+  titel: Fokus · Fokus.png
+  typ: png
+  datei: Fokus.png
+  sha256: 3240b69ccd455658b0fa065cfcdb8d539233b56b234398488e6b19a7c18f1332
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-TEXT-CREDITS-MD
+  version: 0.3.1
+  titel: Fokus · CREDITS.md
+  typ: md
+  datei: aurorae/LinEtChampagneFokus/CREDITS.md
+  sha256: ddd94be31819249d9b58d436af2317bd431f8c4ea018f5b9ec71fc1e112a7600
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-TEXT-LICENSE
+  version: 0.3.1
+  titel: Fokus · LICENSE
+  typ: Text
+  datei: aurorae/LinEtChampagneFokus/LICENSE
+  sha256: 70579995e1177bd5d06ccf12fad0fc0328b88a5dc89d5a560ae4597527adacb2
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-TEXT-LINETCHAMPAGNEFOKUSRC
+  version: 0.3.1
+  titel: Fokus · LinEtChampagneFokusrc
+  typ: Text
+  datei: aurorae/LinEtChampagneFokus/LinEtChampagneFokusrc
+  sha256: 99a22cd0efe17ad2206a166f4f37e13ed59da31eb36d36c88d271b4366d9806e
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-ALLDESKTOPS-SVG
+  version: 0.3.1
+  titel: Fokus · alldesktops.svg
+  typ: svg
+  datei: aurorae/LinEtChampagneFokus/alldesktops.svg
+  sha256: f0511e2d771c154186e0ae430a012f673f9475543d02ffec44baf23724ee0f56
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-CLOSE-SVG
+  version: 0.3.1
+  titel: Fokus · close.svg
+  typ: svg
+  datei: aurorae/LinEtChampagneFokus/close.svg
+  sha256: 0c63e8a1dd2b5d8d6feef1f82a44fd692882b2029768b4fc49f5a27cabcefab3
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-DECORATION-SVG
+  version: 0.3.1
+  titel: Fokus · decoration.svg
+  typ: svg
+  datei: aurorae/LinEtChampagneFokus/decoration.svg
+  sha256: f7f797371d50d54289b85ed63455cfe16a9b708a2e52145f61800fb546197d45
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-HELP-SVG
+  version: 0.3.1
+  titel: Fokus · help.svg
+  typ: svg
+  datei: aurorae/LinEtChampagneFokus/help.svg
+  sha256: 5b86fc238830318a659da5ebd4b71dd32780642e69978dca9d3e4feec7387441
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-KEEPABOVE-SVG
+  version: 0.3.1
+  titel: Fokus · keepabove.svg
+  typ: svg
+  datei: aurorae/LinEtChampagneFokus/keepabove.svg
+  sha256: 29aec1f79b50f1adf30ebbe5c2a8fad7917bdd628a34693544be8cac80584bd1
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-KEEPBELOW-SVG
+  version: 0.3.1
+  titel: Fokus · keepbelow.svg
+  typ: svg
+  datei: aurorae/LinEtChampagneFokus/keepbelow.svg
+  sha256: f2cdbbff523053b0402f4b73e902624e41523ecc1cda2e3d5189bf337aca2ab9
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-MAXIMIZE-SVG
+  version: 0.3.1
+  titel: Fokus · maximize.svg
+  typ: svg
+  datei: aurorae/LinEtChampagneFokus/maximize.svg
+  sha256: 846b7acea44c4c7b846e4fc8db9b73261ff56ed245aa78003c2584e3cb4d7f93
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-TEXT-METADATA-DESKTOP
+  version: 0.3.1
+  titel: Fokus · metadata.desktop
+  typ: desktop
+  datei: aurorae/LinEtChampagneFokus/metadata.desktop
+  sha256: 28d56d47d2132a9e582e26603cdd282e8941c6436536a9348ed608a4db1be8dc
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-MINIMIZE-SVG
+  version: 0.3.1
+  titel: Fokus · minimize.svg
+  typ: svg
+  datei: aurorae/LinEtChampagneFokus/minimize.svg
+  sha256: 358e6da321d8d8f4f53d8acdb05c84401ad4022c4d5699ae4a0104be4e6c26a0
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-RESTORE-SVG
+  version: 0.3.1
+  titel: Fokus · restore.svg
+  typ: svg
+  datei: aurorae/LinEtChampagneFokus/restore.svg
+  sha256: 59fa201f20173b461f2ce5a06d1611c2315e765155dfc85e74956664fe52d788
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: ''
+    urheberangabe: CREDITS.md
+    platzierung: Repository
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-FOKUS-001-GRAFIK-SHADE-SVG
+  version: 0.3.1
+  titel: Fokus · shade.svg
+  typ: svg
+  datei: aurorae/LinEtChampagneFokus/shade.svg
+  sha256: 2052fe9fbc524b0bc0e10cd5c737e6042a50bd2c6cecfa3699083e356f66b816
+  herkunft:
+    art: ki
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids: []
+    ki_protokoll_id: KI-008
+  lizenz:
+    bezeichnung_und_version: MIT
+    lizenz_url: ../LICENSE
+    beleg_ids:
+    - LICENSE
+    - Q09
+    namensnennung_erforderlich: true
+    einschraenkungen: Lizenz- und Copyright-Hinweis beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-FOKUS-001
     zeitposition: statisch
     plattform: GitHub
     eigenarchiv_geprueft: null
