@@ -1,10 +1,33 @@
 # Lin et Champagne
 
-**denkakt.design · Plasma 6 · 0.3.1 · Testfassung**
+**denkakt.design · Plasma 6 · Atelier 0.4.0**
 
 Warme Papierflächen, Ordner in Salbeigrün und dunkle Bronzeakzente. Das Theme verbindet KDE Plasma, Dolphin, Konsole, fish, Firefox und VS Code. Jedes Element lässt sich einzeln auswählen.
 
-[Theme herunterladen](https://github.com/kaylib/lin-et-champagne/archive/refs/heads/main.zip) · [MIT für das Haupttheme](LICENSE) · [Credits](CREDITS.md)
+[Gesamtes Repository herunterladen](https://github.com/kaylib/lin-et-champagne/archive/refs/heads/main.zip) · [MIT für das Haupttheme](LICENSE) · [Credits](CREDITS.md)
+
+## Atelier 0.4.0 · Globales Design
+
+![Beispielansicht der Leinenleiste mit aktivem Dateimanager in Salbei und Bronze beim Überfahren](Leiste.png)
+
+**[Atelier 0.4.0 für Plasma 6 herunterladen](https://github.com/kaylib/lin-et-champagne/raw/refs/heads/main/downloads/Lin-et-Champagne-Atelier-0.4.0.zip)** · [Prüfsummen](nachweise/SHA256SUMS)
+
+Atelier kombiniert die Fensterdekoration Fokus, Mint Salbei II, Oxygen Ivoire und das Leinenbild. Auf der Kontrollleiste markiert ein salbeigrüner Strich die aktive Anwendung. Beim Überfahren erscheint ein Bronzeakzent. Die Abbildung zeigt eine gerenderte Beispielanordnung. Deine Widgets und ihre Positionen bleiben erhalten.
+
+1. Entpacke das **Atelier-ZIP** vollständig und öffne im Ordner `Atelier` ein Terminal.
+2. Prüfe die geplanten Dateien und installiere sie ohne sudo mit Python 3.
+
+   ```bash
+   python3 install-atelier.py --dry-run
+   python3 install-atelier.py
+   ```
+
+3. Öffne die Systemeinstellungen neu. Wähle unter **Globales Design → Lin et Champagne – Atelier** nur das Erscheinungsbild aus. Um zuerst die Leiste auszuprobieren, wähle den gleichnamigen **Plasma-Stil**.
+4. Optional kannst du im Bearbeitungsmodus eine schwebende Kontrollleiste mit etwa 46 px Höhe einstellen.
+
+Die Installation überspringt identische Dateien und stoppt bei abweichenden Dateien, bevor sie Änderungen schreibt. Um zurückzuwechseln, wähle das vorherige Design. Das Archiv enthält die Lizenzen und Quellen der Erweiterungen. Die Bezeichnung „Testfassung“ in der beiliegenden Anleitung stammt vom geprüften Paketstand.
+
+Für die folgenden Einzelkomponenten, Firefox, VS Code und fish gelten die Anweisungen im Hauptprojekt. Der separate Installer `install.py --apply` wechselt zurück zur ursprünglichen Plasma-Gestaltung. Die Deinstallation des Hauptprojekts kann gemeinsam genutzte Komponenten entfernen.
 
 ## Optionale Erweiterungen
 
@@ -91,4 +114,4 @@ Für den Neubau werden zusätzlich Pillow und rsvg-convert benötigt. `python3 b
 
 [Credits und Quellen](CREDITS.md) · [Mediennachweise](nachweise/medien.yaml) · [Farbstudie](vorschau.html)
 
-Die neuen Komponenten sind noch nicht im laufenden Plasma-Desktop bestätigt. Firefox benötigt für die dauerhafte Installation eine Mozilla-Signatur.
+Firefox benötigt für die dauerhafte Installation eine Mozilla-Signatur.

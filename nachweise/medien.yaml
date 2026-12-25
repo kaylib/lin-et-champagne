@@ -39,7 +39,7 @@
   titel: Lin et Champagne · README.md
   typ: md
   datei: README.md
-  sha256: 741ab424b39491a0af5224a2797ed641fda7aadab184ac0c6a497035e32cc0e9
+  sha256: b32d1e99c9ac07154b043a41244dcc4524873a07e0454d6c0e7e7c5ac0163f77
   herkunft:
     art: ki
     urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
@@ -76,7 +76,7 @@
   titel: Lin et Champagne · CREDITS.md
   typ: md
   datei: CREDITS.md
-  sha256: 2fb584b90d55b5f9399b0cae600980b527bf561cc66cc1b32075ea1fc4a54bb3
+  sha256: cb33448e3f0e4f9ec7e224ba8c72ce456cf6a6017eb8b74be4c73ee61d28feff
   herkunft:
     art: ki
     urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
@@ -3676,6 +3676,86 @@
     begruendung_fremdeinsatz: Remix der genannten Originalgrafiken
     urheberangabe: CREDITS.md
     platzierung: downloads/
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-GLOBAL-001-GRAFIK-PAKET
+  version: 0.4.0
+  titel: Atelier · PAKET
+  typ: ZIP
+  datei: downloads/Lin-et-Champagne-Atelier-0.4.0.zip
+  sha256: 4a1170e25db8e0784bf5706a8cd6915b4bf5472d1aab211072476cb0f525fbaa
+  herkunft:
+    art: Zusammenstellung
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids:
+    - LIN-THEME-001-GRAFIK-LIN-PNG
+    - LIN-ATELIER-002-GRAFIK-MINT
+    - LIN-ATELIER-002-GRAFIK-LINOXYIVOIRE
+    ki_protokoll_id: KI-009
+  lizenz:
+    bezeichnung_und_version: MIT, GPL-3.0-or-later und LGPL-3.0 je Bestandteil
+    lizenz_url: ../CREDITS.md
+    beleg_ids:
+    - LICENSE
+    - Q10
+    - Q12
+    einschraenkungen: Einzellizenzen, Hinweise und Quellpakete beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-GLOBAL-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: Die Erweiterungen sind Teil der dargestellten und installierbaren
+      Gestaltung.
+    urheberangabe: CREDITS.md
+    platzierung: downloads/
+    status: Testfassung
+    geprueft_am: ''
+    geprueft_von: ''
+- id: LIN-GLOBAL-001-GRAFIK-LEISTE
+  version: 0.4.0
+  titel: Atelier · LEISTE
+  typ: PNG
+  datei: Leiste.png
+  sha256: 42829c8ff01aa0da00d6f64ecc8baaa1dc4b6352b8bbeff5c8339c834780c192
+  herkunft:
+    art: Zusammenstellung
+    urheber: Projekt Lin et Champagne · KI-Beiträge siehe CREDITS.md
+    plattform: OpenAI Codex
+    original_url: ''
+    abgerufen_am: ''
+    bestandteile_ids:
+    - LIN-THEME-001-GRAFIK-LIN-PNG
+    - LIN-ATELIER-002-GRAFIK-MINT
+    - LIN-ATELIER-002-GRAFIK-LINOXYIVOIRE
+    ki_protokoll_id: KI-009
+  lizenz:
+    bezeichnung_und_version: MIT, GPL-3.0-or-later und LGPL-3.0 je Bestandteil
+    lizenz_url: ../CREDITS.md
+    beleg_ids:
+    - LICENSE
+    - Q10
+    - Q12
+    einschraenkungen: Einzellizenzen, Hinweise und Quellpakete beibehalten.
+  bearbeitungen: []
+  verwendungen:
+  - format: Software
+    produktion: LIN-GLOBAL-001
+    zeitposition: statisch
+    plattform: GitHub
+    eigenarchiv_geprueft: null
+    neuproduktion_geprueft: true
+    begruendung_fremdeinsatz: Die Erweiterungen sind Teil der dargestellten und installierbaren
+      Gestaltung.
+    urheberangabe: CREDITS.md
+    platzierung: README.md
     status: Testfassung
     geprueft_am: ''
     geprueft_von: ''

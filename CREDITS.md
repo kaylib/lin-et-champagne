@@ -43,3 +43,10 @@ KI-008 · Variante der eigenen Aurorae-Dekoration, mit OpenAI Codex erstellt. Q0
 - **Q10 · Mint Salbei II** — [Mint-X](https://github.com/linuxmint/mint-x-icons/tree/c37445a7b79fb818d2c1dfa2e24baac6a472c039/usr/share/icons/Mint-X/places/48), Copyright 2010–2014 Clement Lefebvre. [GPL-3.0-or-later](https://github.com/linuxmint/mint-x-icons/blob/c37445a7b79fb818d2c1dfa2e24baac6a472c039/debian/copyright). Ordner und Papierkörbe umgefärbt und eigene Zeichen ergänzt. Die MIT-Quellzeichen bleiben mit ihrem Hinweis im ZIP enthalten.
 - **Q12 · Oxygen Ivoire** — [KDE Oxygen](https://github.com/KDE/oxygen/tree/2a9a8989be69309773d382990402ebab563038fe/cursors/src), Grafikkontakt laut README Riccardo Iaconelli. [GNU LGPL Version 3](https://github.com/KDE/oxygen/blob/2a9a8989be69309773d382990402ebab563038fe/cursors/LICENSE). 13 Zeigerformen, neue Palette, Größen und Aliasse. Für den Neubau im entpackten Ordner python3 generate.py ausführen. Die erzeugten Zeiger liegen im Unterordner LinOxyIvoire/cursors.
 - **KI-006 und KI-007** — Unabhängige Bearbeitungen vom 25.12.2026 mit OpenAI Codex. Jede Erweiterung wird mit Originalen, Bearbeitungsquellen und Lizenztexten als separates Archiv angeboten. Die Lizenz des Hauptthemes gilt nicht pauschal für diese Archive.
+
+## Atelier 0.4.0 · Globales Design
+
+- KI-009 · Eigene Gestaltung der Kontrollleiste und Aufgabenmarkierungen mit Unterstützung von OpenAI Codex. Die Vergleichsansicht kombiniert das Leinenmotiv, Symbole aus Mint Salbei II und einen Zeiger aus Oxygen Ivoire.
+- Q14 · [KDE Plasma – Vorgaben für globale Designs](https://github.com/KDE/plasma-workspace/blob/master/lookandfeel/org.kde.breeze/contents/defaults) für die Konfigurationsschlüssel.
+- Q15 · [KDE Plasma – Aufgabenleisten-Elemente](https://github.com/KDE/libplasma/blob/master/src/desktoptheme/breeze/widgets/tasks.svg) für die Benennung der Zustände.
+- MIT für die eigenen Komponenten. Für die enthaltenen Erweiterungen und ihre Darstellungen gelten die oben genannten Lizenzhinweise Q10 und Q12. Das Atelier-Archiv enthält die vollständigen Quellpakete unter `Quellen/`.
