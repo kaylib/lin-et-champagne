@@ -2,6 +2,12 @@
 
 **denkakt.design · Plasma 6 · Atelier 0.4.0**
 
+**Deutsch · KI-Hinweis**  
+Lin et Champagne wurde mit künstlicher Intelligenz erstellt. OpenAI Codex unterstützte die Gestaltung, Programmierung und Dokumentation. Das Leinen-Hintergrundbild wurde mit OpenAI ImageGen erzeugt. [Quellen und Mitwirkende](CREDITS.md)
+
+**English · AI disclosure**  
+Lin et Champagne was created with the help of artificial intelligence. OpenAI Codex assisted with design, programming, and documentation. OpenAI ImageGen generated the linen wallpaper. [Sources and credits](CREDITS.md)
+
 Warme Papierflächen, Ordner in Salbeigrün und dunkle Bronzeakzente. Das Theme verbindet KDE Plasma, Dolphin, Konsole, fish, Firefox und VS Code. Jedes Element lässt sich einzeln auswählen.
 
 [Gesamtes Repository herunterladen](https://github.com/kaylib/lin-et-champagne/archive/refs/heads/main.zip) · [MIT für das Haupttheme](LICENSE) · [Credits](CREDITS.md)
